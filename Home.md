@@ -4,7 +4,7 @@ Este é o site da aplicação desenvolvida para a disciplina de Projeto de Desen
 
 Abaixo, estão listados o pitch e o canvas da aplicação.
 
-Pitch: https://youtu.be/8lwXxFzpLGE
-Canvas: https://goo.gl/f0oK3q
+* [Pitch](https://youtu.be/8lwXxFzpLGE)
+* [Canvas](https://goo.gl/f0oK3q)
 
 
