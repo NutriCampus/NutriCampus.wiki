@@ -1,31 +1,17 @@
-### Desenvolvedores ###
+* **[Diego de Freitas Bezerra](https://github.com/ddefb)**
+Bacharelado em Ciência da Computação - UFRPE/UAG
 
-**[Diego de Freitas Bezerra](https://github.com/ddefb)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
+* **[Eduardo Ferreira Félix](https://github.com/EduFelix)**;
+Bacharelado em Ciência da Computação - UFRPE/UAG
 
-**[Eduardo Ferreira Félix](https://github.com/EduFelix)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
+* **[Felipe Guimarães Pacheco](https://github.com/fgpacheco)**;
+Bacharelado em Ciência da Computação - UFRPE/UAG
 
-**[Felipe Guimarães Pacheco](https://github.com/fgpacheco)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
+* **[Jorge Veloso dos Santos](https://github.com/JorgeVeloso)**;
+Bacharelado em Ciência da Computação - UFRPE/UAG
 
-**[Jorge Veloso dos Santos](https://github.com/JorgeVeloso)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
+* **[José Kellison de Almeida Silva](https://github.com/kellisonjk)**;
+Bacharelado em Ciência da Computação - UFRPE/UAG
 
-**[José Kellison de Almeida Silva](https://github.com/kellisonjk)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
-
-**[Paulo Mateus da Silva](https://github.com/TroniPM)**;
-Universidade Federal Rural de Pernambuco;
-Unidade Acadêmica de Garanhuns;
-Bacharelado em Ciência da Computação
+* **[Paulo Mateus da Silva](https://github.com/TroniPM)**;
+Bacharelado em Ciência da Computação - UFRPE/UAG
