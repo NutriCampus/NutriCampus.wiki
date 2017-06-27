@@ -1,4 +1,5 @@
-Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabilidade de cada uma das releases:
+Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabilidade e aceitação de cada uma das releases:
+
 * Release 01:
    * Testes de Usabilidade
       * [Roteiro e resultado](https://drive.google.com/open?id=0B2FMzybPhQ9CVHBBczNTWHVSUUE)
