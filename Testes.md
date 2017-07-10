@@ -7,7 +7,7 @@ Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabi
    * Testes de Aceitação
       * [Detalhamento do processo (dados e resultados)](https://drive.google.com/open?id=0B2FMzybPhQ9CSWJhMXotMlRFc0E)
 
-* Release 01:
+* Release 02:
    * Testes de Usabilidade
       * Roteiro e resultado
       * Videos
