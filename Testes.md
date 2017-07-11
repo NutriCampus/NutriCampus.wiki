@@ -11,4 +11,4 @@ Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabi
    * Testes de Usabilidade
       * [Video](https://drive.google.com/open?id=0B86XPNi_MxE8ZUFBb2xvT3Q4dm8)
    * Testes de Aceitação
-      * Detalhamento do processo (dados e resultados)(https://drive.google.com/open?id=0B3MotnumK2K9VmVTMVI5T2lWRk0)
+      * [Detalhamento do processo (dados e resultados)](https://drive.google.com/open?id=0B3MotnumK2K9VmVTMVI5T2lWRk0)
