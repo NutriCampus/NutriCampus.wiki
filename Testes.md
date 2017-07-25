@@ -1,3 +1,11 @@
+### Unitários
+Os testes unitários foram implementados para as classes de utilitários utilizados pelo aplicativo, como alguns desses utilitários são dependentes dos recursos do Android (i.e. reconhecidos também como testes de instrumentação), eles foram alocados dentro da pasta: `androidTest`. 
+
+Para acessar os testes unitários:
+* [Unitários](https://github.com/NutriCampus/NutriCampus/tree/master/app/src/test/java/com/nutricampus/app)
+* [Unitários/Instrumentação](https://github.com/NutriCampus/NutriCampus/tree/master/app/src/androidTest/java/com/nutricampus/app/utils)
+
+### Aceitação e Usabilidade
 Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabilidade e aceitação de cada uma das releases:
 
 * Release 01:
@@ -16,7 +24,7 @@ Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabi
 
 * Release 03:
    * Testes de Usabilidade
-      * [Roteiro e resultado](#)
-      * [Videos](#)
+      * Roteiro e resultado
+      * Videos
    * Testes de Aceitação
       * [Automatizados](https://github.com/NutriCampus/NutriCampus/tree/master/app/src/androidTest/java/com/nutricampus/app/acceptance)
