@@ -1,3 +1,5 @@
+Reports dos testes executados no último pull request realizado: https://nutricampus.github.io/NutriCampusUnitTestReport/
+
 ### Unitários
 Os testes unitários foram implementados para as classes de utilitários utilizados pelo aplicativo, como alguns desses utilitários são dependentes dos recursos do Android (i.e. reconhecidos também como testes de instrumentação), eles foram alocados dentro da pasta: `androidTest`. 
 
