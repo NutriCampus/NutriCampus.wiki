@@ -33,8 +33,9 @@ Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabi
 
 * Release 04:
    * Testes de Usabilidade
-      * [Roteiro e resultado](https://docs.google.com/document/d/1S8eJo8Ln93xEtJ00m6Ya_kkapjkzLarEKKsH8lhuIJo/edit?usp=sharing)
+      * [Roteiro e resultado](https://docs.google.com/document/d/13pyvDl41x1JxvvnoAIh8opE8BdTQY-IRVw3kkvGPYcY/edit?usp=sharing)
       * [Vídeos](https://drive.google.com/drive/folders/0B86XPNi_MxE8SF83NkFwTERKMU0?usp=sharing)
+      * [Questionário](https://docs.google.com/forms/d/1u6Z5olW_zg2wupPdTk2LX_XcW0cG1XnIGCLDF7P9snI/edit?usp=sharing)
    * Testes de Aceitação
       * [Automatizados](https://github.com/NutriCampus/NutriCampus/tree/kellisonjk/app/src/androidTest/java/com/nutricampus/app/acceptance)
 
