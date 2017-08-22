@@ -40,7 +40,7 @@ Abaixo estão os links para o acesso aos arquivos referentes aos testes de usabi
       * [Automatizados](https://github.com/NutriCampus/NutriCampus/tree/kellisonjk/app/src/androidTest/java/com/nutricampus/app/acceptance)
 
 
-* Release 04:
+* Release 05:
    * Testes de Usabilidade
       * [Roteiro e resultado](https://drive.google.com/open?id=0B1hZ6xSO-vUyWDlwd0RtYmlyNGM)
       * [Vídeos](https://drive.google.com/open?id=0B2FMzybPhQ9CX2dZbi1HZE5OUmM)
